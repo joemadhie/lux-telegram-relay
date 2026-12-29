@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "lux-telegram-relay",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "lux-telegram-db",
+    "database_id": "6bfb349f-87e7-4a70-b450-dff72d5145ee"
+  }],
+  "triggers": { "crons": ["2,7,12,17,22,27,32,37,42,47,52,57 * * * *"] }
+}
